@@ -17,6 +17,11 @@ namespace Stot_company.DataAss.Entity
         [EmailAddress]
         public string? Email { get; set; }
 
+
+        public DateTime ArrearsClient {  get; set; }
+
+        public decimal? Payment {  get; set; }
+
         [Required]
         [Range(minimum:18, maximum:80)]
         public int Age { get; set; }

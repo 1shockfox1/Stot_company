@@ -6,8 +6,8 @@ namespace Stot_company.DataAss.DAO
 {
     public class OrderRepository
     {
-        private readonly Stotcomp _stotcomp;
-        public OrderRepository(Stotcomp stotcomp)
+        private readonly GgContext _stotcomp;
+        public OrderRepository(GgContext stotcomp)
         {
             _stotcomp = stotcomp;
         }
@@ -37,9 +37,23 @@ namespace Stot_company.DataAss.DAO
             return order;
         }
 
-        public List<Order> GetAllOrdersDefiniteConst_Comp(DateOnly start, DateOnly end)
+        public List<Order> GetAllOrdersDefiniteConst_Comp(string start, string end)
         {
-            return _stotcomp.Orders.Include(q=>q.Date_Order).ToList();
+            return _stotcomp.Orders.Where(q => q.Date_Order >= DateTime.Parse(start) &&
+            q.Date_Order <= (DateTime.Parse(end))).ToList();
+        }
+
+        public decimal AllSumOrder()
+        {
+            return _stotcomp.Orders.Sum(q => q.Price);
+        }
+        public List<Order> TimeOverdueWork(DateTime date)
+        {
+            return _stotcomp.Orders.Include(q => q.Date_Order).ToList();
+        }
+        public List<Order> OrderNearestOne(DateTime date)
+        {
+            return _stotcomp.Orders.Include(q => q.Date_Order).ToList();
         }
     }
 }

@@ -15,9 +15,10 @@ namespace Stot_company.DataAss.Entity
         public string? Name_Order { get; set; }
 
         [Required]
-        public DateOnly Date_Order { get; set; }
 
-        
+        public DateTime Date_Order { get; set; }
+
+     
         [Required]
         public int Price { get; set; }
 

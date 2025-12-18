@@ -6,8 +6,8 @@ namespace Stot_company.DataAss.DAO
     public class ClientRepositiry
     {
         
-        private readonly Stotcomp _stotcomp;
-        public ClientRepositiry(Stotcomp stotcomp)
+        private readonly GgContext _stotcomp;
+        public ClientRepositiry(GgContext stotcomp)
         {
             _stotcomp = stotcomp;
         }
@@ -28,5 +28,16 @@ namespace Stot_company.DataAss.DAO
             await _stotcomp.SaveChangesAsync();
             return client;
         }
+
+        public List<Client> ListPaymentClient()
+        {
+            return _stotcomp.Clients.Include(q => q.Payment).ToList();
+        }
+
+        public List<Client> ArrearsClient()
+        {
+            return _stotcomp.Clients.Include(q => q.ArrearsClient).ToList();
+        }
+
     }
 }

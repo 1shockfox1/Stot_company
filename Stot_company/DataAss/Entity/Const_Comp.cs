@@ -14,8 +14,8 @@ namespace Stot_company.DataAss.Entity
 
         [Required]
         public string? Name_Comp { get; set; }
-
-     
+        [Required]
+        public string? Work_Price { get; set; }
 
         [Required]
         public string? Location { get; set; }

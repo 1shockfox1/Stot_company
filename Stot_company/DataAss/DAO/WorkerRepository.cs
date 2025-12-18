@@ -6,8 +6,8 @@ namespace Stot_company.DataAss.DAO
 {
     public class WorkerRepository
     {
-        private readonly Stotcomp _stotcomp;
-        public WorkerRepository(Stotcomp stotcomp)
+        private readonly GgContext _stotcomp;
+        public WorkerRepository(GgContext stotcomp)
         {
             _stotcomp = stotcomp;
         }

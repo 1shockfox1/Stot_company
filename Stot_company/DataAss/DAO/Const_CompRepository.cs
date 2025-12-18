@@ -6,8 +6,8 @@ namespace Stot_company.DataAss.DAO
 {
     public class Const_CompRepository
     {
-        private readonly Stotcomp _stotcomp;
-        public Const_CompRepository(Stotcomp stotcomp)
+        private readonly GgContext _stotcomp;
+        public Const_CompRepository(GgContext stotcomp)
         {
             _stotcomp = stotcomp;
         }
@@ -41,6 +41,13 @@ namespace Stot_company.DataAss.DAO
             return _stotcomp.Consts.Include(_ =>_.Workers).ToList();
         }
 
+        public decimal AllWorkSum()
+        {
+            return _stotcomp.Orders.Sum(q => q.Price);
+        }
+
         
+
+
     }
 }

@@ -11,7 +11,7 @@ namespace Stot_company.DataAss.Data
     public class Mutation
     {
 
-        public async Task<Client> CreateClient([Service] ClientRepositiry clientRepositiry, [Service] ITopicEventSender eventSender, string depName, string lastName, string email, int age, int passport, string sex, int id)
+        public async Task<Client> CreateClient([Service] ClientRepositiry clientRepositiry, [Service] ITopicEventSender eventSender, string depName, string lastName, DateTime dateTime, string email, decimal payment, int age, int passport, string sex, int id)
         {
             var dep = new Client
             { 
@@ -21,6 +21,8 @@ namespace Stot_company.DataAss.Data
                 Age = age,
                 Passport = passport,
                 Sex = sex,
+                ArrearsClient = dateTime,
+                Payment = payment,
                 IdClient = id
                 
             };
@@ -71,7 +73,7 @@ namespace Stot_company.DataAss.Data
             return createDep;
         }
 
-        public async Task<Const_Comp> CreateWithOrderId([Service] Const_CompRepository const_CompRepository, [Service] ITopicEventSender eventSender, int id, string name_Const, string location,int quantity_Worker, int ordId)
+        public async Task<Const_Comp> CreateWithOrderId([Service] Const_CompRepository const_CompRepository, [Service] ITopicEventSender eventSender, int id, string name_Const, string location,int quantity_Worker, string wk_price, int ordId)
         {
             Const_Comp cnst = new Const_Comp
             {
@@ -79,12 +81,13 @@ namespace Stot_company.DataAss.Data
                Name_Comp = name_Const,
                Location = location,
                Quantity_Worker = quantity_Worker,
+               Work_Price = wk_price,
                IdOrder = ordId
             };
             var createOrd = await const_CompRepository.CreateConst_Comp(cnst);
             return createOrd;
         }
-        public async Task<Const_Comp> CreateWithOrderName([Service] Const_CompRepository const_CompRepository, [Service] ITopicEventSender eventSender, int id, string name_Const, string location, int quantity_Worker, int ordName)
+        public async Task<Const_Comp> CreateWithOrderName([Service] Const_CompRepository const_CompRepository, [Service] ITopicEventSender eventSender, int id, string name_Const, string wk_price,  string  location, int quantity_Worker, int ordName)
         {
             Const_Comp cnst = new Const_Comp
             {
@@ -92,12 +95,13 @@ namespace Stot_company.DataAss.Data
                 Name_Comp = name_Const,
                 Location = location,
                 Quantity_Worker = quantity_Worker,
+                Work_Price = wk_price,
                 Order = new Order { IdOrder = ordName }
             };
             var createOrd = await const_CompRepository.CreateConst_Comp(cnst);
             return createOrd;
         }
-        public async Task<Const_Comp> CreateConst_Comp([Service] Const_CompRepository const_CompRepository, [Service] ITopicEventSender eventSender, int id, string name_Const, string location, int quantity_Worker, int ordId)
+        public async Task<Const_Comp> CreateConst_Comp([Service] Const_CompRepository const_CompRepository, [Service] ITopicEventSender eventSender, int id, string wk_price, string name_Const, string location, int quantity_Worker, int ordId)
         {
             var dep = new Const_Comp 
             {
@@ -105,6 +109,7 @@ namespace Stot_company.DataAss.Data
                 Name_Comp = name_Const,
                 Location = location,
                 Quantity_Worker = quantity_Worker,
+                Work_Price = wk_price,
                 IdOrder = ordId
             };
             var createDep = await const_CompRepository.CreateConst_Comp(dep);
