@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\OrderRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\DAO\\OrderRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\DataSeeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\Data\\DataSeeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Mutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\Data\\Mutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\Data\\Query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\Data\\Subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\GgContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\Entity\\GgContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\Const_Comp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\Entity\\Const_Comp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\Const_CompRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\DAO\\Const_CompRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\Entity\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\ClientRepositiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Stot_company\\DataAss\\DAO\\ClientRepositiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\Data\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\DataSeeder.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\Data\\DataSeeder.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwB8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:11:51.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Mutation.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Mutation.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\Data\\Mutation.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Mutation.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\Data\\Mutation.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwDYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:11:55.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Query.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Query.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\Data\\Query.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Query.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\Data\\Query.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwBIAAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:11:58.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Subscription.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Subscription.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\Data\\Subscription.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Data\\Subscription.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\Data\\Subscription.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:12:01.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\Program.cs",
+              "RelativeDocumentMoniker": "Stot_company\\Program.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\Program.cs",
+              "RelativeToolTip": "Stot_company\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:12:12.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GgContext.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\GgContext.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\Entity\\GgContext.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\GgContext.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\Entity\\GgContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:13:04.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Const_Comp.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\Const_Comp.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\Entity\\Const_Comp.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\Const_Comp.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\Entity\\Const_Comp.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:49:12.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Const_CompRepository.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\Const_CompRepository.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\DAO\\Const_CompRepository.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\Const_CompRepository.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\DAO\\Const_CompRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:02:51.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\DAO\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\OrderRepository.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\DAO\\OrderRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAvwDMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:03:02.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\Order.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\Entity\\Order.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\Entity\\Order.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\Entity\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:17:46.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClientRepositiry.cs",
+              "DocumentMoniker": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\ClientRepositiry.cs",
+              "RelativeDocumentMoniker": "Stot_company\\DataAss\\DAO\\ClientRepositiry.cs",
+              "ToolTip": "C:\\Users\\shockfox\\source\\repos\\Stot_company\\Stot_company\\DataAss\\DAO\\ClientRepositiry.cs",
+              "RelativeToolTip": "Stot_company\\DataAss\\DAO\\ClientRepositiry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:18:04.744Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
